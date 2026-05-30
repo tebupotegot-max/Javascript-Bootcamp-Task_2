@@ -1,0 +1,143 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #eef1f5;
+  min-height: 100vh;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 50px 20px;
+}
+
+.container {
+  width: 100%;
+  max-width: 540px;
+}
+
+h1 {
+  text-align: center;
+  font-size: 24px;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin-bottom: 24px;
+  letter-spacing: 0.3px;
+}
+
+.form-box {
+  background-color: #ffffff;
+  padding: 28px;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.07);
+}
+
+.form-box input {
+  display: block;
+  width: 100%;
+  padding: 11px 14px;
+  margin-bottom: 14px;
+  font-size: 14px;
+  border: 1.5px solid #dde2ea;
+  border-radius: 8px;
+  outline: none;
+  color: #333;
+  transition: border-color 0.2s;
+}
+
+.form-box input:focus {
+  border-color: #4a6cf7;
+}
+
+.form-box button {
+  width: 100%;
+  padding: 12px;
+  background-color: #4a6cf7;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.form-box button:hover {
+  background-color: #3a5be0;
+}
+
+#resultBox {
+  margin-top: 16px;
+  padding: 13px 18px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  display: none;
+}
+
+#resultBox.pass {
+  background-color: #eafaf1;
+  color: #1e7e4a;
+  border: 1.5px solid #b7e4c7;
+  display: block;
+}
+
+#resultBox.fail {
+  background-color: #fff0f0;
+  color: #c0392b;
+  border: 1.5px solid #f5c6c6;
+  display: block;
+}
+
+.list-section {
+  margin-top: 24px;
+  background-color: #ffffff;
+  padding: 22px 28px;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.07);
+}
+
+.list-section h2 {
+  font-size: 15px;
+  font-weight: 600;
+  color: #555;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  margin-bottom: 14px;
+}
+
+#studentList {
+  list-style: none;
+  padding: 0;
+}
+
+#studentList li {
+  padding: 10px 12px;
+  border-bottom: 1px solid #f0f0f0;
+  font-size: 14px;
+}
+
+#studentList li:last-child {
+  border-bottom: none;
+}
+
+#studentList li.list-pass {
+  color: #1e7e4a;
+  border-left: 4px solid #2ecc71;
+  padding-left: 12px;
+}
+
+#studentList li.list-fail {
+  color: #c0392b;
+  border-left: 4px solid #e74c3c;
+  padding-left: 12px;
+}
+
+#emptyMsg {
+  color: #aaa;
+  font-size: 13px;
+  font-style: italic;
+}
